@@ -1,0 +1,158 @@
+proxies:
+- {name: 🇮🇹IT-202.50.253.110-000, server: 202.50.253.110, port: 19999, type: ss, cipher: aes-256-gcm, password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=}
+- {name: 🇺🇸US-95.173.217.120-001, server: 95.173.217.120, port: 19999, type: ss, cipher: aes-256-gcm, password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=}
+- {name: 🇮🇹IT-202.50.253.110-002, server: 202.50.253.110, port: 19999, type: ss, cipher: aes-256-gcm, password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=}
+- {name: 🇺🇸US-172.245.106.236-003, server: 172.245.106.236, port: 52080, type: vmess, uuid: 069b590d-895b-4707-bf71-7c204c3f6e77, alterId: 0, cipher: auto, skip-cert-verify: true, network: http, ws-path: /x, tls: false, ws-headers: {Host: down-cdn.dingtalk.com}}
+- {name: 🇺🇸US-172.245.106.236-004, server: 172.245.106.236, port: 23567, type: vmess, uuid: 94b804fa-f7f0-4105-9544-ec667c876bee, alterId: 0, cipher: auto, skip-cert-verify: true, network: http, ws-path: /x, tls: false, ws-headers: {Host: down-cdn.dingtalk.com}}
+- {name: 🇺🇸US-107.172.18.132-005, server: 107.172.18.132, port: 52080, type: vmess, uuid: 2ceddc69-0f1a-44b2-b7b3-fd6674c3fc59, alterId: 0, cipher: auto, skip-cert-verify: true, network: http, ws-path: /3x, tls: false, ws-headers: {Host: 107.172.18.132}}
+- {name: 🏁RELAY-104.21.41.92-006, server: guanwang.awsno.com, port: 443, type: vmess, uuid: 6a89a215-22bf-4bd7-9642-b95b2e09583a, alterId: 0, cipher: auto, skip-cert-verify: true, network: ws, ws-path: /hls/cctv5phd.m3u8, tls: true, ws-headers: {Host: guanwang.awsno.com}}
+- {name: 🏁RELAY-172.67.190.164-007, server: 172.67.190.164, port: 443, type: vmess, uuid: 6a89a215-22bf-4bd7-9642-b95b2e09583a, alterId: 0, cipher: auto, skip-cert-verify: true, network: ws, ws-path: /hls/cctv5phd.m3u8, tls: true, ws-headers: {Host: guanwang.awsno.com}}
+- {name: 🇩🇪DE-47.254.128.109-008, server: 47.254.128.109, port: "443?", type: ss, cipher: 2022-blake3-chacha20-poly1305, password: 8yO3ANWefuuGs1lRKXECQA1FEhxlWFV2ppQMcBaZo5Y=}
+- {name: 🇩🇪DE-47.254.128.109-009, server: 47.254.128.109, port: "443?", type: ss, cipher: 2022-blake3-chacha20-poly1305, password: 8yO3ANWefuuGs1lRKXECQA1FEhxlWFV2ppQMcBaZo5Y=}
+- {name: 🏁RELAY-104.18.152.152-010, server: 104.18.152.152, port: 443, type: trojan, password: humanity, sni: www.ignitelimit.com, skip-cert-verify: true}
+- {name: 🏁RELAY-104.18.152.50-011, server: 104.18.152.50, port: 443, type: trojan, password: humanity, sni: www.ignitelimit.com, skip-cert-verify: true}
+- {name: 🏁RELAY-104.18.152.77-012, server: 104.18.152.77, port: 443, type: trojan, password: humanity, sni: www.ignitelimit.com, skip-cert-verify: true}
+- {name: 🏁RELAY-104.18.152.108-013, server: 104.18.152.108, port: 443, type: trojan, password: humanity, sni: www.ignitelimit.com, skip-cert-verify: true}
+- {name: 🏁RELAY-104.16.174.22-014, server: 104.16.174.22, port: 443, type: trojan, password: humanity, sni: www.ignitelimit.com, skip-cert-verify: true}
+- {name: 🏁RELAY-104.16.174.6-015, server: 104.16.174.6, port: 443, type: trojan, password: humanity, sni: www.ignitelimit.com, skip-cert-verify: true}
+- {name: 🇺🇸US-147.90.234.133-016, server: tinkered-pennies-puppies.freesocks.work, port: "443?", type: ss, cipher: chacha20-ietf-poly1305, password: hbGrpfvNrJsUmKmPbR3iY2}
+- {name: 🏁RELAY-104.18.22.63-017, server: www.ignitelimit.com, port: 443, type: trojan, password: humanity, skip-cert-verify: true}
+- {name: 🇦🇶NOWHERE-0.0.0.0-018, server: chengbai02.ascwt179.com, port: "13223?", type: ss, cipher: aes-128-gcm, password: JVrsLLN1tkN8oXZO}
+- {name: 🇬🇧GB-82.38.31.35-019, server: 82.38.31.35, port: "443?", type: ss, cipher: chacha20-ietf-poly1305, password: oZIoA69Q8yhcQV8ka3Pa3A}
+- {name: 🇯🇵JP-43.165.170.244-020, server: cindy52.ceoiii.com, port: 36803, type: vmess, uuid: a6ab6513-6ec3-327f-a068-b89fe72954b8, alterId: 0, cipher: auto, skip-cert-verify: true, network: ws, ws-path: /hls/cctv5phd.m3u8, tls: false, ws-headers: {Host: ajax.microsoft.com}}
+- {name: 🇨🇳CN-149.41.128.204-021, server: cindy50.ceoiii.com, port: 36801, type: vmess, uuid: a6ab6513-6ec3-327f-a068-b89fe72954b8, alterId: 0, cipher: auto, skip-cert-verify: true, network: ws, ws-path: /hls/cctv5phd.m3u8, tls: false, ws-headers: {Host: ajax.microsoft.com}}
+- {name: 🇨🇳CN-149.41.128.204-022, server: cindy50.ceoiii.com, port: 36801, type: vmess, uuid: a6ab6513-6ec3-327f-a068-b89fe72954b8, alterId: 0, cipher: auto, skip-cert-verify: true, network: ws, ws-path: /hls/cctv5phd.m3u8, tls: false, ws-headers: {Host: ajax.microsoft.com}}
+- {name: 🇷🇺RU-176.32.35.51-023, server: 176.32.35.51, port: "10910?", type: ss, cipher: aes-256-gcm, password: 895b4b796a357570}
+- {name: 🇷🇺RU-176.32.35.51-024, server: 176.32.35.51, port: "10916?", type: ss, cipher: aes-256-gcm, password: 895b4b796a357570}
+- {name: 🇷🇺RU-195.133.5.207-025, server: 195.133.5.207, port: "20188?", type: ss, cipher: aes-256-gcm, password: bdb313adf74c2ede}
+- {name: 🏁RELAY-104.16.174.36-026, server: 104.16.174.36, port: 443, type: trojan, password: humanity, sni: www.ignitelimit.com, skip-cert-verify: true}
+- {name: 🏁RELAY-104.18.152.225-027, server: 104.18.152.225, port: 443, type: trojan, password: humanity, sni: www.ignitelimit.com, skip-cert-verify: true}
+- {name: 🏁RELAY-104.18.152.219-028, server: 104.18.152.219, port: 443, type: trojan, password: humanity, sni: www.ignitelimit.com, skip-cert-verify: true}
+- {name: 🏁RELAY-86.38.214.205-029, server: 86.38.214.205, port: 443, type: trojan, password: humanity, sni: www.ignitelimit.com, skip-cert-verify: true}
+- {name: 🏁RELAY-104.18.152.77-030, server: 104.18.152.77, port: 443, type: trojan, password: humanity, sni: www.ignitelimit.com, skip-cert-verify: true}
+- {name: 🏁RELAY-104.18.152.140-031, server: 104.18.152.140, port: 443, type: trojan, password: humanity, sni: www.ignitelimit.com, skip-cert-verify: true}
+- {name: 🏁RELAY-104.16.174.44-032, server: 104.16.174.44, port: 443, type: trojan, password: humanity, sni: www.ignitelimit.com, skip-cert-verify: true}
+- {name: 🏁RELAY-104.18.152.204-033, server: 104.18.152.204, port: 443, type: trojan, password: humanity, sni: www.ignitelimit.com, skip-cert-verify: true}
+- {name: 🏁RELAY-104.16.174.117-034, server: 104.16.174.117, port: 443, type: trojan, password: humanity, sni: www.ignitelimit.com, skip-cert-verify: true}
+- {name: 🏁RELAY-172.67.74.2-035, server: www.speedtest.org, port: 443, type: trojan, password: humanity, sni: www.ignitelimit.com, skip-cert-verify: true}
+- {name: 🏁RELAY-104.26.15.137-036, server: 104.26.15.137, port: 443, type: trojan, password: humanity, sni: www.ignitelimit.com, skip-cert-verify: true}
+- {name: 🏁RELAY-104.18.152.229-037, server: 104.18.152.229, port: 443, type: trojan, password: humanity, sni: www.ignitelimit.com, skip-cert-verify: true}
+- {name: 🏁RELAY-104.18.152.187-038, server: 104.18.152.187, port: 443, type: trojan, password: humanity, sni: www.ignitelimit.com, skip-cert-verify: true}
+- {name: 🇺🇸US-216.24.57.7-039, server: 216.24.57.7, port: 443, type: trojan, password: humanity, sni: www.ignitelimit.com, skip-cert-verify: true}
+- {name: 🇮🇷IR-2.144.21.112-040, server: 2.144.21.112, port: 40443, type: trojan, password: humanity, sni: www.ignitelimit.com, skip-cert-verify: true}
+- {name: 🇦🇶CLOUDFRONT-3.173.35.97-041, server: www.true.th, port: 80, type: vmess, uuid: a150d554-e962-4632-829f-ee583ada3f95, alterId: 0, cipher: auto, skip-cert-verify: true, network: ws, ws-path: /htun, tls: false, ws-headers: {Host: d7pu5mzr9c4b0.cloudfront.net}}
+- {name: 🇮🇹IT-202.50.253.72-042, server: 202.50.253.72, port: "19999?", type: ss, cipher: aes-256-gcm, password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=}
+- {name: 🇮🇹IT-202.50.253.27-043, server: 202.50.253.27, port: "19999?", type: ss, cipher: aes-256-gcm, password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=}
+- {name: 🇮🇹IT-202.50.253.54-044, server: 202.50.253.54, port: "19999?", type: ss, cipher: aes-256-gcm, password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=}
+- {name: 🇮🇹IT-202.50.253.36-045, server: 202.50.253.36, port: "19999?", type: ss, cipher: aes-256-gcm, password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=}
+- {name: 🇮🇹IT-202.50.253.27-046, server: 202.50.253.27, port: "19999?", type: ss, cipher: aes-256-gcm, password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=}
+- {name: 🇮🇹IT-202.50.253.81-047, server: 202.50.253.81, port: "19999?", type: ss, cipher: aes-256-gcm, password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=}
+- {name: 🇮🇹IT-202.50.253.45-048, server: 202.50.253.45, port: "19999?", type: ss, cipher: aes-256-gcm, password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=}
+- {name: 🇮🇹IT-202.50.253.72-049, server: 202.50.253.72, port: "19999?", type: ss, cipher: aes-256-gcm, password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=}
+- {name: 🇮🇹IT-202.50.253.27-050, server: 202.50.253.27, port: "19999?", type: ss, cipher: aes-256-gcm, password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=}
+- {name: 🇮🇹IT-202.50.253.27-051, server: 202.50.253.27, port: "19999?", type: ss, cipher: aes-256-gcm, password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=}
+- {name: 🇮🇹IT-202.50.253.72-052, server: 202.50.253.72, port: "19999?", type: ss, cipher: aes-256-gcm, password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=}
+- {name: 🇮🇹IT-202.50.253.18-053, server: 202.50.253.18, port: "19999?", type: ss, cipher: aes-256-gcm, password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=}
+- {name: 🇮🇹IT-202.50.253.54-054, server: 202.50.253.54, port: "19999?", type: ss, cipher: aes-256-gcm, password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=}
+- {name: 🇮🇹IT-202.50.253.36-055, server: 202.50.253.36, port: "19999?", type: ss, cipher: aes-256-gcm, password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=}
+- {name: 🇮🇹IT-202.50.253.36-056, server: 202.50.253.36, port: "19999?", type: ss, cipher: aes-256-gcm, password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=}
+- {name: 🇮🇹IT-202.50.253.45-057, server: 202.50.253.45, port: "19999?", type: ss, cipher: aes-256-gcm, password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=}
+- {name: 🇮🇹IT-202.50.253.72-058, server: 202.50.253.72, port: "19999?", type: ss, cipher: aes-256-gcm, password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=}
+- {name: 🇮🇹IT-202.50.253.63-059, server: 202.50.253.63, port: "19999?", type: ss, cipher: aes-256-gcm, password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=}
+- {name: 🇮🇹IT-202.50.253.90-060, server: 202.50.253.90, port: "19999?", type: ss, cipher: aes-256-gcm, password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=}
+- {name: 🇮🇹IT-202.50.253.72-061, server: 202.50.253.72, port: "19999?", type: ss, cipher: aes-256-gcm, password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=}
+- {name: 🇮🇹IT-202.50.253.90-062, server: 202.50.253.90, port: "19999?", type: ss, cipher: aes-256-gcm, password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=}
+- {name: 🇮🇹IT-202.50.253.99-063, server: 202.50.253.99, port: "19999?", type: ss, cipher: aes-256-gcm, password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=}
+- {name: 🇮🇹IT-202.50.253.90-064, server: 202.50.253.90, port: "19999?", type: ss, cipher: aes-256-gcm, password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=}
+- {name: 🇮🇹IT-202.50.253.72-065, server: 202.50.253.72, port: "19999?", type: ss, cipher: aes-256-gcm, password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=}
+- {name: 🇮🇹IT-202.50.253.81-066, server: 202.50.253.81, port: "19999?", type: ss, cipher: aes-256-gcm, password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=}
+- {name: 🇮🇹IT-202.50.253.63-067, server: 202.50.253.63, port: "19999?", type: ss, cipher: aes-256-gcm, password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=}
+- {name: 🇮🇹IT-202.50.253.72-068, server: 202.50.253.72, port: "19999?", type: ss, cipher: aes-256-gcm, password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=}
+- {name: 🇮🇹IT-202.50.253.36-069, server: 202.50.253.36, port: "19999?", type: ss, cipher: aes-256-gcm, password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=}
+- {name: 🇮🇹IT-202.50.253.72-070, server: 202.50.253.72, port: "19999?", type: ss, cipher: aes-256-gcm, password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=}
+- {name: 🇮🇹IT-202.50.253.72-071, server: 202.50.253.72, port: "19999?", type: ss, cipher: aes-256-gcm, password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=}
+- {name: 🇮🇹IT-202.50.253.81-072, server: 202.50.253.81, port: "19999?", type: ss, cipher: aes-256-gcm, password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=}
+- {name: 🇮🇹IT-202.50.253.99-073, server: 202.50.253.99, port: "19999?", type: ss, cipher: aes-256-gcm, password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=}
+- {name: 🇮🇹IT-202.50.253.99-074, server: 202.50.253.99, port: "19999?", type: ss, cipher: aes-256-gcm, password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=}
+- {name: 🇮🇹IT-202.50.253.54-075, server: 202.50.253.54, port: "19999?", type: ss, cipher: aes-256-gcm, password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=}
+- {name: 🇮🇹IT-202.50.253.27-076, server: 202.50.253.27, port: "19999?", type: ss, cipher: aes-256-gcm, password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=}
+- {name: 🇮🇹IT-202.50.253.18-077, server: 202.50.253.18, port: "19999?", type: ss, cipher: aes-256-gcm, password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=}
+- {name: 🇮🇹IT-202.50.253.63-078, server: 202.50.253.63, port: "19999?", type: ss, cipher: aes-256-gcm, password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=}
+- {name: 🇮🇹IT-202.50.253.63-079, server: 202.50.253.63, port: "19999?", type: ss, cipher: aes-256-gcm, password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=}
+- {name: 🇮🇹IT-202.50.253.45-080, server: 202.50.253.45, port: "19999?", type: ss, cipher: aes-256-gcm, password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=}
+- {name: 🇮🇹IT-202.50.253.72-081, server: 202.50.253.72, port: "19999?", type: ss, cipher: aes-256-gcm, password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=}
+- {name: 🇮🇹IT-202.50.253.45-082, server: 202.50.253.45, port: "19999?", type: ss, cipher: aes-256-gcm, password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=}
+- {name: 🇮🇹IT-202.50.253.72-083, server: 202.50.253.72, port: "19999?", type: ss, cipher: aes-256-gcm, password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=}
+- {name: 🇭🇰HK-212.192.13.91-084, server: 212.192.13.91, port: "30129?", type: ss, cipher: aes-256-gcm, password: 7e1dd4c55bf85da5}
+- {name: "🇫🇷FR-"2001:bc8:32d7:225::3"-085", server: "2001:bc8:32d7:225::3", port: 55009, type: vmess, uuid: cd80d0a4-a8ef-4492-b956-da82a6cecaf9, alterId: 0, cipher: auto, skip-cert-verify: true, network: ws, ws-path: /0zNW56sF, tls: false, ws-headers: {Host: "2001:bc8:32d7:225::3"}}
+- {name: 🇦🇶NOWHERE-0.0.0.0-086, server: blackshadow.dpdns.org, port: 443, type: trojan, password: 2bcfbfba-b446-4ad5-93ad-72af9e008f61, sni: blackshadow.dpdns.org, skip-cert-verify: true}
+- {name: 🇮🇷IR-94.182.88.61-087, server: 94.182.88.61, port: 2078, type: vmess, uuid: 8c207682-e007-4a0d-88a3-68b8638b3d10, alterId: 0, cipher: auto, skip-cert-verify: true, network: tcp, ws-path: /, tls: false, ws-headers: {Host: 94.182.88.61}}
+- {name: 🏁RELAY-104.18.152.208-088, server: 104.18.152.208, port: 443, type: trojan, password: humanity, sni: www.ignitelimit.com, skip-cert-verify: true}
+- {name: 🏁RELAY-104.18.152.133-089, server: 104.18.152.133, port: 443, type: trojan, password: humanity, sni: www.ignitelimit.com, skip-cert-verify: true}
+- {name: 🏁RELAY-104.21.83.68-090, server: hk2.998998.best, port: 443, type: vmess, uuid: 5504eaa8-1395-402f-8e0e-75ecd762e627, alterId: 0, cipher: auto, skip-cert-verify: true, network: ws, ws-path: /asivewritten, tls: true, ws-headers: {Host: server15.9966338.xyz}}
+- {name: 🇮🇹IT-202.50.253.18-091, server: 202.50.253.18, port: "19999?", type: ss, cipher: aes-256-gcm, password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=}
+- {name: 🇮🇹IT-202.50.253.72-092, server: 202.50.253.72, port: "19999?", type: ss, cipher: aes-256-gcm, password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=}
+- {name: 🇮🇹IT-202.50.253.63-093, server: 202.50.253.63, port: "19999?", type: ss, cipher: aes-256-gcm, password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=}
+- {name: 🇮🇹IT-202.50.253.81-094, server: 202.50.253.81, port: "19999?", type: ss, cipher: aes-256-gcm, password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=}
+- {name: 🇮🇹IT-202.50.253.36-095, server: 202.50.253.36, port: "19999?", type: ss, cipher: aes-256-gcm, password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=}
+- {name: 🇩🇪DE-23.165.200.150-096, server: 23.165.200.150, port: 52080, type: vmess, uuid: 672cdade-bb05-4c86-b578-e5d09b79524a, alterId: 0, cipher: auto, skip-cert-verify: true, network: tcp, ws-path: /QQqun-737805443, tls: false, ws-headers: {Host: down-cdn.dingtalk.com}}
+- {name: 🇩🇪DE-23.165.200.150-097, server: 23.165.200.150, port: 52080, type: vmess, uuid: 672cdade-bb05-4c86-b578-e5d09b79524a, alterId: 0, cipher: auto, skip-cert-verify: true, network: tcp, ws-path: /QQqun-737805443, tls: false, ws-headers: {Host: down-cdn.dingtalk.com}}
+- {name: 🇮🇹IT-202.50.253.90-098, server: 202.50.253.90, port: "19999?", type: ss, cipher: aes-256-gcm, password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=}
+- {name: 🇮🇹IT-202.50.253.72-099, server: 202.50.253.72, port: "19999?", type: ss, cipher: aes-256-gcm, password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=}
+- {name: 🇮🇹IT-202.50.253.54-100, server: 202.50.253.54, port: "19999?", type: ss, cipher: aes-256-gcm, password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=}
+- {name: 🇮🇹IT-202.50.253.45-101, server: 202.50.253.45, port: "19999?", type: ss, cipher: aes-256-gcm, password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=}
+- {name: 🇮🇹IT-202.50.253.99-102, server: 202.50.253.99, port: "19999?", type: ss, cipher: aes-256-gcm, password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=}
+- {name: 🇮🇹IT-202.50.253.72-103, server: 202.50.253.72, port: "19999?", type: ss, cipher: aes-256-gcm, password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=}
+- {name: 🇮🇹IT-202.50.253.90-104, server: 202.50.253.90, port: "19999?", type: ss, cipher: aes-256-gcm, password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=}
+- {name: 🇮🇹IT-202.50.253.45-105, server: 202.50.253.45, port: "19999?", type: ss, cipher: aes-256-gcm, password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=}
+- {name: 🇰🇷KR-3.39.239.13-106, server: dp8yk.xiaoyan.io, port: 16616, type: vmess, uuid: 904f0569-8695-466f-97cf-0de2face1b46, alterId: 0, cipher: auto, skip-cert-verify: true, network: ws, ws-path: /, tls: false, ws-headers: {Host: f9309cc88637c26f552a1a64fb311cae.mobgslb.tbcache.com}}
+- {name: 🇮🇹IT-202.50.253.63-107, server: 202.50.253.63, port: "19999?", type: ss, cipher: aes-256-gcm, password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=}
+- {name: 🇭🇰HK-54.46.123.26-108, server: sclass-00.catcat321.com, port: 20103, type: trojan, password: d9064589-74af-432a-9390-5d8a9da281bf, sni: hk.catxstar.com, skip-cert-verify: true}
+- {name: 🇮🇹IT-202.50.253.90-109, server: 202.50.253.90, port: "19999?", type: ss, cipher: aes-256-gcm, password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=}
+- {name: 🇮🇹IT-202.50.253.36-110, server: 202.50.253.36, port: "19999?", type: ss, cipher: aes-256-gcm, password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=}
+- {name: 🇮🇹IT-202.50.253.99-111, server: 202.50.253.99, port: "19999?", type: ss, cipher: aes-256-gcm, password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=}
+- {name: 🇮🇹IT-202.50.253.54-112, server: 202.50.253.54, port: "19999?", type: ss, cipher: aes-256-gcm, password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=}
+- {name: 🇮🇹IT-202.50.253.18-113, server: 202.50.253.18, port: "19999?", type: ss, cipher: aes-256-gcm, password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=}
+- {name: 🇮🇹IT-202.50.253.36-114, server: 202.50.253.36, port: "19999?", type: ss, cipher: aes-256-gcm, password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=}
+- {name: 🇮🇹IT-202.50.253.81-115, server: 202.50.253.81, port: "19999?", type: ss, cipher: aes-256-gcm, password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=}
+- {name: 🇮🇹IT-202.50.253.63-116, server: 202.50.253.63, port: "19999?", type: ss, cipher: aes-256-gcm, password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=}
+- {name: 🇮🇹IT-202.50.253.36-117, server: 202.50.253.36, port: "19999?", type: ss, cipher: aes-256-gcm, password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=}
+- {name: 🇮🇹IT-202.50.253.81-118, server: 202.50.253.81, port: "19999?", type: ss, cipher: aes-256-gcm, password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=}
+- {name: 🇮🇹IT-202.50.253.18-119, server: 202.50.253.18, port: "19999?", type: ss, cipher: aes-256-gcm, password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=}
+- {name: 🇮🇹IT-202.50.253.27-120, server: 202.50.253.27, port: "19999?", type: ss, cipher: aes-256-gcm, password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=}
+- {name: 🇮🇹IT-202.50.253.90-121, server: 202.50.253.90, port: "19999?", type: ss, cipher: aes-256-gcm, password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=}
+- {name: 🇯🇵JP-47.91.15.175-122, server: 47.91.15.175, port: "5555?", type: ss, cipher: aes-256-gcm, password: 123456}
+- {name: 🇮🇹IT-202.50.253.27-123, server: 202.50.253.27, port: "19999?", type: ss, cipher: aes-256-gcm, password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=}
+- {name: 🇮🇹IT-202.50.253.81-124, server: 202.50.253.81, port: "19999?", type: ss, cipher: aes-256-gcm, password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=}
+- {name: 🇮🇹IT-202.50.253.18-125, server: 202.50.253.18, port: "19999?", type: ss, cipher: aes-256-gcm, password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=}
+- {name: 🇮🇹IT-202.50.253.45-126, server: 202.50.253.45, port: "19999?", type: ss, cipher: aes-256-gcm, password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=}
+- {name: 🇮🇹IT-202.50.253.63-127, server: 202.50.253.63, port: "19999?", type: ss, cipher: aes-256-gcm, password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=}
+- {name: 🇮🇹IT-202.50.253.90-128, server: 202.50.253.90, port: "19999?", type: ss, cipher: aes-256-gcm, password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=}
+- {name: 🇮🇹IT-202.50.253.45-129, server: 202.50.253.45, port: "19999?", type: ss, cipher: aes-256-gcm, password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=}
+- {name: 🇮🇹IT-202.50.253.36-130, server: 202.50.253.36, port: "19999?", type: ss, cipher: aes-256-gcm, password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=}
+- {name: 🇦🇪AE-151.247.78.15-131, server: 151.247.78.15, port: 11371, type: vmess, uuid: 5c040f1d-45db-43bd-8d46-e4950e433735, alterId: 0, cipher: auto, skip-cert-verify: true, network: tcp, ws-path: /, tls: true, ws-headers: {Host: 151.247.78.15}}
+- {name: 🇺🇸US-158.173.4.208-132, server: 158.173.4.208, port: 1270, type: vmess, uuid: 5c040f1d-45db-43bd-8d46-e4950e433735, alterId: 0, cipher: auto, skip-cert-verify: true, network: tcp, ws-path: /, tls: true, ws-headers: {Host: 158.173.4.208}}
+- {name: 🇺🇸US-158.173.6.208-133, server: 158.173.6.208, port: 1270, type: vmess, uuid: 5c040f1d-45db-43bd-8d46-e4950e433735, alterId: 0, cipher: auto, skip-cert-verify: true, network: tcp, ws-path: /, tls: true, ws-headers: {Host: 158.173.6.208}}
+- {name: 🇺🇸US-76.9.109.15-134, server: 76.9.109.15, port: 11371, type: vmess, uuid: 5c040f1d-45db-43bd-8d46-e4950e433735, alterId: 0, cipher: auto, skip-cert-verify: true, network: tcp, ws-path: /, tls: true, ws-headers: {Host: xmfhlpy.com}}
+- {name: 🇺🇸US-76.9.109.15-135, server: 76.9.109.15, port: 11371, type: vmess, uuid: 5c040f1d-45db-43bd-8d46-e4950e433735, alterId: 0, cipher: auto, skip-cert-verify: true, network: tcp, ws-path: /, tls: true, ws-headers: {Host: 76.9.109.15}}
+- {name: 🇨🇦CA-178.93.212.8-136, server: 178.93.212.8, port: 1270, type: vmess, uuid: 5c040f1d-45db-43bd-8d46-e4950e433735, alterId: 0, cipher: auto, skip-cert-verify: true, network: tcp, ws-path: /, tls: true, ws-headers: {Host: 178.93.212.8}}
+- {name: 🇮🇹IT-202.50.253.141-137, server: 202.50.253.141, port: 11371, type: vmess, uuid: 5c040f1d-45db-43bd-8d46-e4950e433735, alterId: 0, cipher: auto, skip-cert-verify: true, network: tcp, ws-path: /, tls: true, ws-headers: {Host: 202.50.253.141}}
+- {name: 🇮🇹IT-202.50.253.96-138, server: 202.50.253.96, port: 11371, type: vmess, uuid: 5c040f1d-45db-43bd-8d46-e4950e433735, alterId: 0, cipher: auto, skip-cert-verify: true, network: tcp, ws-path: /, tls: true, ws-headers: {Host: 202.50.253.96}}
+- {name: 🇮🇷IR-37.32.43.250-139, server: 37.32.43.250, port: 2020, type: vmess, uuid: 4566938d-e1cd-4d6c-b363-d42b698dba44, alterId: 0, cipher: auto, skip-cert-verify: true, network: tcp, ws-path: "/?TELEGRAM--B2Hub-B2Hub-B2Hub-B2Hub-B2Hub-B2Hub-B2Hub-B2Hub-B2Hub-B2Hub--TELEGRAM", tls: false, ws-headers: {Host: "/?Telegram---PLANB_NET---PLANB_NET---PLANB_NET---PLANB_NET"}}
+- {name: 🇫🇷FR-57.131.151.126-140, server: 57.131.151.126, port: 4443, type: vmess, uuid: 34542a7b-a4a1-424b-a201-f1a442ebb903, alterId: 0, cipher: auto, skip-cert-verify: true, network: tcp, ws-path: /, tls: false, ws-headers: {Host: 57.131.151.126}}
+- {name: 🇮🇹IT-202.50.253.69-141, server: 202.50.253.69, port: 11371, type: vmess, uuid: 5c040f1d-45db-43bd-8d46-e4950e433735, alterId: 0, cipher: auto, skip-cert-verify: true, network: tcp, ws-path: /, tls: true, ws-headers: {Host: 202.50.253.69}}
+- {name: 🇮🇹IT-202.50.253.69-142, server: 202.50.253.69, port: 11371, type: vmess, uuid: 5c040f1d-45db-43bd-8d46-e4950e433735, alterId: 0, cipher: auto, skip-cert-verify: true, network: tcp, ws-path: /, tls: true, ws-headers: {Host: 202.50.253.69}}
+- {name: 🇷🇺RU-31.57.98.15-143, server: 31.57.98.15, port: 11371, type: vmess, uuid: 5c040f1d-45db-43bd-8d46-e4950e433735, alterId: 0, cipher: auto, skip-cert-verify: true, network: tcp, ws-path: /, tls: true, ws-headers: {Host: xmfhlpy.com}}
+- {name: 🇩🇪DE-47.254.141.39-144, server: 47.254.141.39, port: "443?", type: ss, cipher: 2022-blake3-chacha20-poly1305, password: 8yO3ANWefuuGs1lRKXECQA1FEhxlWFV2ppQMcBaZo5Y=}
+- {name: 🇩🇪DE-18.196.46.76-145, server: 18.196.46.76, port: "443?", type: ss, cipher: 2022-blake3-chacha20-poly1305, password: 8yO3ANWefuuGs1lRKXECQA1FEhxlWFV2ppQMcBaZo5Y=}
+- {name: 🇮🇪IE-54.195.132.67-146, server: 54.195.132.67, port: "443?", type: ss, cipher: 2022-blake3-chacha20-poly1305, password: VuOgWqU2a8Ew0W8VwTVzXC/gevVkZKdzHxXmEnfrC4Y=}
+- {name: 🇺🇸US-31.77.143.194-147, server: 31.77.143.194, port: "41697?", type: ss, cipher: chacha20-ietf-poly1305, password: wVLeGJNfDXwqQflLCSryq2}
+- {name: 🇩🇪DE-151.242.31.125-148, server: 151.242.31.125, port: 1270, type: vmess, uuid: 5c040f1d-45db-43bd-8d46-e4950e433735, alterId: 0, cipher: auto, skip-cert-verify: true, network: tcp, ws-path: /, tls: true, ws-headers: {Host: 151.242.31.125}}
+- {name: 🇮🇪IE-34.241.106.94-149, server: 34.241.106.94, port: "443?", type: ss, cipher: 2022-blake3-chacha20-poly1305, password: X3BKGcxUgHYKThDsyocjD2kSDROVnl2/RH69/uzLH58=}
+- {name: 🇮🇪IE-34.243.27.88-150, server: 34.243.27.88, port: "443?", type: ss, cipher: 2022-blake3-chacha20-poly1305, password: b30VZLo90J6k5yvdNrJEWuMEWLx7BieBt304aI9mTyo=}
+- {name: 🇩🇪DE-8.211.57.43-151, server: 8.211.57.43, port: "443?", type: ss, cipher: 2022-blake3-chacha20-poly1305, password: 8yO3ANWefuuGs1lRKXECQA1FEhxlWFV2ppQMcBaZo5Y=}
+- {name: 🇫🇷FR-51.44.165.15-152, server: 51.44.165.15, port: "443?", type: ss, cipher: 2022-blake3-chacha20-poly1305, password: +Swuws7mvR4pbA6jXQMD2jNPg0A9xX/Ozu+aHYTMdvg=}
+- {name: 🇺🇸US-38.91.100.217-153, server: 38.91.100.217, port: 1270, type: vmess, uuid: 5c040f1d-45db-43bd-8d46-e4950e433735, alterId: 0, cipher: auto, skip-cert-verify: true, network: tcp, ws-path: /, tls: true, ws-headers: {Host: 38.91.100.217}}
+- {name: 🇨🇳CN-112.49.58.0-154, server: a.6.n.3.d.u.2.9.6.kr01-ae5.entry.v51124-3a.qpon, port: 20041, type: ss, cipher: aes-256-gcm, password: 85eb68cb-a974-32c3-bf3d-14e43b45f41c}
+- {name: 🇫🇷FR-169.58.46.72-155, server: 169.58.46.72, port: 8388, type: ss, cipher: aes-256-gcm, password: rkNqU6U3TSbqsET81+XXz2omLJrPEStpZrO4+waMn2c=}
+- {name: 🏁RELAY-192.0.2.1-156, server: 192.0.2.1, port: 1, type: vmess, uuid: 6c6a0625-ac3f-4bd8-9cc8-0545e4e11409, alterId: 0, cipher: auto, skip-cert-verify: true, network: tcp, ws-path: /, tls: false, ws-headers: {Host: 192.0.2.1}}
